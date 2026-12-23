@@ -11,7 +11,11 @@ The third volume of the Paper City animated-film project: original films, practi
 
 ## Film library
 
-The established gallery is [Not Quite Explained](https://videos.6x7.gr/). Volume III releases will be indexed here as their final picture, sound, and quality checks are completed.
+The established gallery is [Not Quite Explained](https://videos.6x7.gr/).
+
+- **[Miso & Pip — New Music Edition](https://github.com/philipposk/paper-city-3/releases/tag/miso-pip-score-v2):** 39 individually rescored shorts, one chaptered 16:16 compilation, plus the editable scores and checksums. Original picture and Foley are preserved. [Full film](https://github.com/philipposk/paper-city-3/releases/download/miso-pip-score-v2/00-39-ways-to-be-friends-new-music-ccb0efe8abdc.mp4).
+- [Continuity handbook](docs/CONTINUITY.md) — prior methods, failures, production standards and creative lessons.
+- [Previous archive index](docs/ARCHIVE-INDEX.md) — 53 recent masters matched to their existing public archives; linked, not duplicated.
 
 ## Production principles
 
@@ -23,4 +27,4 @@ The established gallery is [Not Quite Explained](https://videos.6x7.gr/). Volume
 
 ## Status
 
-Volume III established 23 December 2026. Finished releases and the continuity handbook will be added after verification.
+Volume III established 23 December 2026. The first release is the alternate-score anthology; other new films enter the archive only when production and review are complete. No previous archive is moved or overwritten.
